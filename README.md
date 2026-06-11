@@ -2,6 +2,8 @@
 
 A gravity-based arcade game built with HTML5 Canvas. Click to pulse gravity, pull asteroids into orbit, and build your planetary mass.
 
+![Screenshot](screenshots/gameplay1.png)
+
 ## How to Play
 
 - **Click/tap** to emit a gravity pulse — this pulls nearby asteroids toward your planet
@@ -23,6 +25,10 @@ A gravity-based arcade game built with HTML5 Canvas. Click to pulse gravity, pul
 - Sound effects via Web Audio API
 - High score saved to localStorage
 - Game pauses when switching tabs
+
+## Screenshots
+
+![Gameplay](screenshots/gameplay2.png)
 
 ## Play
 
