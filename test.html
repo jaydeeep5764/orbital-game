@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+<canvas id="c" width="800" height="600" style="background:#111"></canvas>
+<script>
+const c = document.getElementById('c');
+const ctx = c.getContext('2d');
+ctx.fillStyle = '#ff6600';
+ctx.fillRect(100, 100, 200, 200);
+ctx.beginPath();
+ctx.arc(400, 300, 80, 0, Math.PI * 2);
+ctx.fillStyle = '#ffcc00';
+ctx.fill();
+</script>
+</body>
+</html>
